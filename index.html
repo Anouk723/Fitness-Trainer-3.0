@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Fitness & Sport Training</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.25);
+}
+
+.workout {
+    display: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+ul li {
+    background: rgba(255,255,255,0.2);
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.back-btn {
+    display: block;
+    margin: 40px auto;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    color: #c33764;
+}
+.section-title {
+    margin-top: 80px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- STARTSEITE -->
+<div class="container" id="home">
+    <h1>Training auswählen</h1>
+
+    <h2>Fitness-Trainingsmethoden</h2>
+    <div class="grid">
+        <div class="card" onclick="showWorkout('schnellkraft')">Schnellkraft</div>
+        <div class="card" onclick="showWorkout('maximalkraft')">Maximalkraft</div>
+        <div class="card" onclick="showWorkout('ausdauer')">Ausdauer</div>
+        <div class="card" onclick="showWorkout('beweglichkeit')">Beweglichkeit</div>
+        <div class="card" onclick="showWorkout('intensitaet')">Intensitätstraining</div>
+        <div class="card" onclick="showWorkout('entspannung')">Entspannung</div>
+    </div>
+
+    <h2 class="section-title">Sportarten</h2>
+    <div class="grid">
+        <div class="card" onclick="showWorkout('fussball')">⚽ Fußball</div>
+        <div class="card" onclick="showWorkout('basketball')">🏀 Basketball</div>
+        <div class="card" onclick="showWorkout('handball')">🤾 Handball</div>
+        <div class="card" onclick="showWorkout('schwimmen')">🏊 Schwimmen</div>
+    </div>
+</div>
+
+<!-- FITNESSMETHODEN -->
+<div class="container workout" id="schnellkraft">
+<h2>Schnellkraft Workout</h2>
+<ul>
+<li>Box Jumps</li>
+<li>Jump Squats</li>
+<li>Medizinball-Würfe</li>
+<li>Sprints</li>
+<li>Kettlebell Swings</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="maximalkraft">
+<h2>Maximalkraft Workout</h2>
+<ul>
+<li>Kniebeugen</li>
+<li>Kreuzheben</li>
+<li>Bankdrücken</li>
+<li>Schulterdrücken</li>
+<li>Klimmzüge</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="ausdauer">
+<h2>Ausdauer Workout</h2>
+<ul>
+<li>Joggen</li>
+<li>Radfahren</li>
+<li>Rudern</li>
+<li>Seilspringen</li>
+<li>Burpees</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="beweglichkeit">
+<h2>Beweglichkeit Workout</h2>
+<ul>
+<li>Hüftmobilisation</li>
+<li>Wirbelsäulenrotation</li>
+<li>Schulterkreisen</li>
+<li>Beinrückseiten-Dehnung</li>
+<li>Sonnengruß</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="intensitaet">
+<h2>Intensitätstraining (HIIT)</h2>
+<ul>
+<li>Burpees</li>
+<li>Mountain Climbers</li>
+<li>Jump Lunges</li>
+<li>High Knees</li>
+<li>Plank Jacks</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="entspannung">
+<h2>Entspannung & Regeneration</h2>
+<ul>
+<li>Atemübungen</li>
+<li>Meditation</li>
+<li>Faszientraining</li>
+<li>Sanftes Yoga</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<!-- SPORTARTEN -->
+<div class="container workout" id="fussball">
+<h2>Fußball – Trainingsübungen</h2>
+<ul>
+<li>Sprints mit Richtungswechsel</li>
+<li>Koordinationsleiter</li>
+<li>Einbeinige Kniebeugen</li>
+<li>Core-Stabilisation</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="basketball">
+<h2>Basketball – Trainingsübungen</h2>
+<ul>
+<li>Vertikale Sprünge</li>
+<li>Defensive Slides</li>
+<li>Reaktionsdrills</li>
+<li>Core-Rotation</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="handball">
+<h2>Handball – Trainingsübungen</h2>
+<ul>
+<li>Sprungwürfe</li>
+<li>Schulterkräftigung</li>
+<li>Agility Drills</li>
+<li>Explosive Ausfallschritte</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<div class="container workout" id="schwimmen">
+<h2>Schwimmen – Trainingsübungen</h2>
+<ul>
+<li>Rumpfstabilisation</li>
+<li>Zugübungen mit Theraband</li>
+<li>Bein-Kick-Training</li>
+<li>Atemtechnik</li>
+</ul>
+<button class="back-btn" onclick="goHome()">Zurück</button>
+</div>
+
+<script>
+function showWorkout(id){
+    document.getElementById("home").style.display = "none";
+    document.querySelectorAll(".workout").forEach(w => w.style.display = "none");
+    document.getElementById(id).style.display = "block";
+}
+function goHome(){
+    document.getElementById("home").style.display = "block";
+    document.querySelectorAll(".workout").forEach(w => w.style.display = "none");
+}
+</script>
+
+</body>
+</html>
